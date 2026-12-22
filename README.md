@@ -18,7 +18,7 @@ and cybersecurity lab projects.
 
 | Incident | Description | Status |
 |---|---|---|
-| INC-001 | Debian wireless connectivity failure | Resolved |
+| INC-001 |(incident-reports/INC-001/README.md) | Debian wireless connectivity failure | Resolved |
 
 ## Methodology
 - Problem identification
