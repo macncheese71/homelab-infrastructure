@@ -83,6 +83,28 @@ Network functionality was restored through systematic troubleshooting, fault iso
 - Incident management
 - Technical documentation
 
+  
+Alex Rodriguez
+2:26 PM (0 minutes ago)
+to me
+
+## Diagnostic Evidence
+
+### 01 — Initial Connectivity Failure
+Internal Intel wireless adapter exhibiting severe packet loss.
+
+![Initial packet loss](01_intel_packet_loss.png)
+
+### 02 — Hardware Substitution
+External Alfa wireless adapter restoring gateway connectivity with zero packet loss.
+
+![Gateway connectivity restored](02_alfa_gateway_success.png)
+
+### 03 — Final Service Validation
+Successful DNS resolution, external connectivity, and HTTP/2 200 response.
+
+![Successful service validation](03_dns_https_success.png)
+
 ## Security Notice
 
 Credentials and private network identifiers are excluded or redacted from public documentation.
